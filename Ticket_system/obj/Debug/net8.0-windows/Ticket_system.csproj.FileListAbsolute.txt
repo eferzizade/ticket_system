@@ -1,0 +1,17 @@
+C:\Users\user\Desktop\c#\Ticket_system\Ticket_system\bin\Debug\net8.0-windows\Ticket_system.exe
+C:\Users\user\Desktop\c#\Ticket_system\Ticket_system\bin\Debug\net8.0-windows\Ticket_system.deps.json
+C:\Users\user\Desktop\c#\Ticket_system\Ticket_system\bin\Debug\net8.0-windows\Ticket_system.runtimeconfig.json
+C:\Users\user\Desktop\c#\Ticket_system\Ticket_system\bin\Debug\net8.0-windows\Ticket_system.dll
+C:\Users\user\Desktop\c#\Ticket_system\Ticket_system\bin\Debug\net8.0-windows\Ticket_system.pdb
+C:\Users\user\Desktop\c#\Ticket_system\Ticket_system\obj\Debug\net8.0-windows\Ticket_system.Form1.resources
+C:\Users\user\Desktop\c#\Ticket_system\Ticket_system\obj\Debug\net8.0-windows\Ticket_system.csproj.GenerateResource.cache
+C:\Users\user\Desktop\c#\Ticket_system\Ticket_system\obj\Debug\net8.0-windows\Ticket_system.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\c#\Ticket_system\Ticket_system\obj\Debug\net8.0-windows\Ticket_system.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\c#\Ticket_system\Ticket_system\obj\Debug\net8.0-windows\Ticket_system.AssemblyInfo.cs
+C:\Users\user\Desktop\c#\Ticket_system\Ticket_system\obj\Debug\net8.0-windows\Ticket_system.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\c#\Ticket_system\Ticket_system\obj\Debug\net8.0-windows\Ticket_system.dll
+C:\Users\user\Desktop\c#\Ticket_system\Ticket_system\obj\Debug\net8.0-windows\refint\Ticket_system.dll
+C:\Users\user\Desktop\c#\Ticket_system\Ticket_system\obj\Debug\net8.0-windows\Ticket_system.pdb
+C:\Users\user\Desktop\c#\Ticket_system\Ticket_system\obj\Debug\net8.0-windows\Ticket_system.genruntimeconfig.cache
+C:\Users\user\Desktop\c#\Ticket_system\Ticket_system\obj\Debug\net8.0-windows\ref\Ticket_system.dll
+C:\Users\user\Desktop\c#\Ticket_system\Ticket_system\obj\Debug\net8.0-windows\Ticket_system.Properties.Resources.resources
